@@ -28,7 +28,7 @@ function render(){
   });
 }
 function removeItem(i){release(items[i]);items.splice(i,1);render();updateControls()}
-function updateControls(){const done=items.filter(x=>x.resultBlob).length,pending=items.length-done;processBtn.disabled=processing||!pending;clearBtn.disabled=processing||!items.length;downloadBtn.hidden=!done;if(!processing)statusText.textContent=items.length?`${items.length} imagem(ns) na fila${done?` • ${done} processada(s)`:""}`:"Nenhuma imagem selecionada"}
+function updateControls(){const done=items.filter(x=>x.resultBlob).length,pending=items.length-done;document.body.classList.toggle("has-items",items.length>0);processBtn.disabled=processing||!pending;clearBtn.disabled=processing||!items.length;downloadBtn.hidden=!done;if(!processing)statusText.textContent=items.length?`${items.length} imagem(ns) na fila${done?` • ${done} processada(s)`:""}`:"Nenhuma imagem selecionada"}
 
 processBtn.addEventListener("click",async()=>{
   const queue=items.filter(x=>!x.resultBlob);if(!queue.length||processing)return;processing=true;progressWrap.hidden=false;updateControls();render();let done=0;

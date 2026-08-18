@@ -1,18 +1,42 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Removedor de Fundo em Lote</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-<body><main class="container py-5"><section class="card shadow-lg border-0 rounded-4 p-4 app-card">
-  <header class="text-center mb-4"><h1 class="fw-bold title">Removedor de Fundo</h1><p class="mb-0 text-muted">Remova fundos claros de várias imagens de uma só vez</p></header>
-  <label class="upload-area" for="fileInput" id="uploadArea"><span class="upload-icon mb-3">📁</span><strong class="d-block fs-5">Clique ou arraste imagens aqui</strong><span class="text-muted small">PNG, JPG ou WEBP • seleção múltipla</span></label>
-  <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp" multiple hidden>
-  <div class="actions mt-4"><button class="btn btn-warning btn-lg fw-bold" id="processBtn" disabled>Remover fundos</button><button class="btn btn-dark btn-lg fw-bold" id="downloadBtn" hidden>Baixar PNGs</button><button class="btn btn-outline-secondary btn-lg" id="clearBtn" disabled>Limpar</button></div>
-  <div class="mt-3" id="progressWrap" hidden><div class="progress" role="progressbar" aria-label="Progresso"><div class="progress-bar bg-warning text-dark" id="progressBar" style="width:0%">0%</div></div></div>
-  <p class="text-center mt-3 mb-0 text-muted" id="status" aria-live="polite">Nenhuma imagem selecionada</p><div class="preview-grid mt-4" id="previewGrid"></div>
-</section></main></body>
+
+<body>
+  <div class="background-orb orb-one"></div>
+  <div class="background-orb orb-two"></div>
+  <main class="container py-5">
+    <section class="app-card">
+      <header class="app-header">
+        <h1 class="fw-bold title">Removedor de Fundo</h1>
+        <img class="company-logo" src="assets/logo-hc4.png" alt="Consórcio HC4">
+      </header>
+      <label class="upload-area" for="fileInput" id="uploadArea"><span class="upload-icon mb-3"
+          aria-hidden="true">⇧</span><strong class="d-block fs-5">Solte suas imagens aqui</strong><span
+          class="upload-divider">ou</span><span class="select-label">Escolha os arquivos</span><span
+          class="formats">PNG, JPG ou WEBP • seleção múltipla</span></label>
+      <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp" multiple hidden>
+      <div class="actions mt-4"><button class="btn btn-warning btn-lg fw-bold" id="processBtn" disabled>Remover
+          fundos</button><button class="btn btn-dark btn-lg fw-bold" id="downloadBtn" hidden>Baixar PNGs</button><button
+          class="btn btn-outline-secondary btn-lg" id="clearBtn" disabled>Limpar</button></div>
+      <div class="mt-3" id="progressWrap" hidden>
+        <div class="progress" role="progressbar" aria-label="Progresso">
+          <div class="progress-bar bg-warning text-dark" id="progressBar" style="width:0%">0%</div>
+        </div>
+      </div>
+      <p class="status-text" id="status" aria-live="polite">Nenhuma imagem selecionada</p>
+      <div class="preview-grid mt-4" id="previewGrid"></div>
+      <footer class="app-footer"><span>Desenvolvido por</span> <strong>Pedro Andrade</strong></footer>
+    </section>
+  </main>
+</body>
+
 </html>
