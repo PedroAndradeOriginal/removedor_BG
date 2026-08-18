@@ -1,6 +1,8 @@
 # Removedor de Fundo em Lote
 
-Aplicação web simples para remover fundos claros de imagens diretamente no navegador. Permite selecionar ou arrastar várias imagens, processá-las em lote e baixar cada resultado em PNG com transparência.
+Aplicação web simples para remover fundos claros (APENAS FUNDOS CLAROS) de imagens diretamente no navegador. Permite selecionar ou arrastar várias imagens, processá-las em lote e baixar cada resultado em PNG com transparência.
+
+https://pedroandradeoriginal.github.io/removedor_BG/
 
 ## Recursos
 
